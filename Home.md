@@ -7,13 +7,14 @@ Welcome to the Sonar_12f1822 wiki!
  x < 20   -> don't care
  x > 5000 -> 5000
 
-                 __________  
-           Vdd---|1   ●   8|---Vss         
-  (RA5)mmSonar---|2       7|---cmSonar(RA0)
-        (RA4)×---|3       6|---SCL(RA1)    
-        (RA3)×---|4       5|---SDA(RA2)    
-                 ==========         
-                   ピン配置
+                  __________
+            Vdd---|1  ●   8|---Vss
+   (RA5)mmSonar---|2      7|---cmSonar(RA0)
+          (RA4)---|3      6|---SCL(RA1)
+          (RA3)---|4      5|---SDA(RA2)
+                  ==========
+
+  ピン配置
 
 送られるデータは2byteで，距離を表す数値を上位8bit,下位8bitに分けて送信する．
 そのため送るデータ形式は unsigned int であり，
